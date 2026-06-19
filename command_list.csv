@@ -1,0 +1,43 @@
+    1  git config --global user.name "Тимофій"
+    2  git config --global user.email timacs2017@gmail.com
+    3  git clone https://github.com/timacs2017-lgtm/HW_10.git
+    4  cd HW_10
+    5  type nul text_ignore.txt
+    6  type null text_ignore.txt
+    7  touch text_ignore.txt
+    8  notepad .gitignore
+    9  notepad .gitignore
+   10  git status
+   11  notepad .gitignore
+   12  git status
+   13  git add
+   14  git add 
+   15  git add .
+   16  commit "New Setting"
+   17  git commit "New Setting"
+   18  git commit "New"
+   19  git commit -m "New Settings"
+   20  touch main_test.txt
+   21  git add.
+   22  git add .
+   23  git commit -m "New"
+   24  git branch develop 
+   25  git checkout 
+   26  git checkout develop
+   27  touch develop_test.txt
+   28  git commit -m "New develop"
+   29  nano develop_test.txt
+   30  git status
+   31  git commit -m "Change"
+   32  git status
+   33  git chekout main
+   34   chekout main
+   35  git checkout main
+   36  git merge devolop 
+   37  git log
+   38  git merge devolop 
+   39  git merge develop
+   40  git log
+   41  [200~command_list.csv
+   42  command_list.csv
+   43  history > command_list.csv
